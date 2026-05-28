@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ResolveNow-/static/css/main.ac6ee86d.css",
+    "main.js": "/ResolveNow-/static/js/main.537a3b2e.js",
+    "static/media/Image1.png": "/ResolveNow-/static/media/Image1.18d41874d2bd3fcfdc92.png",
+    "index.html": "/ResolveNow-/index.html",
+    "main.ac6ee86d.css.map": "/ResolveNow-/static/css/main.ac6ee86d.css.map",
+    "main.537a3b2e.js.map": "/ResolveNow-/static/js/main.537a3b2e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ac6ee86d.css",
+    "static/js/main.537a3b2e.js"
+  ]
+}
